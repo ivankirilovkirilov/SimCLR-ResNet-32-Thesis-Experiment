@@ -1,0 +1,19 @@
+Multi-seed thesis consistency report
+Seeds: 123, 42, 999
+
+Configuration compatibility: PASS
+- All state files share the same training configuration signature and expected condition count.
+
+Overall mode ranking by seed: PASS (3/3 checks, required)
+- No failing conditions.
+
+Pretraining beats initialization by label budget: PASS (12/12 checks, required)
+- No failing conditions.
+
+Warm-start beats initialization by label budget: PASS (12/12 checks, required)
+- No failing conditions.
+
+Winner stability by augmentation and label budget: PASS (12/12 checks, informative)
+- No failing conditions.
+
+Overall thesis support across all required checks: PASS

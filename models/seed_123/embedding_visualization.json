@@ -1,0 +1,409 @@
+{
+  "sampled_per_class": 250,
+  "checkpoints": {
+    "Random initialization": {
+      "path": "C:\\Users\\admin\\Desktop\\diplomna\\simCLR\\oop\\resnet32\\models\\seed_123\\simclr_initial_weights.pth",
+      "num_samples": 2500,
+      "compactness_mean": 0.038184,
+      "center_separation_mean": 0.014136,
+      "center_separation_min": 0.003694,
+      "separation_compactness_ratio": 0.370212,
+      "per_class_compactness": {
+        "airplane": 0.03724,
+        "automobile": 0.036512,
+        "bird": 0.037349,
+        "cat": 0.040106,
+        "deer": 0.038173,
+        "dog": 0.040056,
+        "frog": 0.032886,
+        "horse": 0.040878,
+        "ship": 0.039197,
+        "truck": 0.039443
+      },
+      "silhouette_score": -0.079386,
+      "nearest_center_pair": {
+        "left_class": "bird",
+        "right_class": "deer",
+        "distance": 0.003694
+      },
+      "pca_variance_sum": 0.6482325196266174,
+      "tsne_perplexity": 30.0,
+      "umap_neighbors": 20.0,
+      "umap_min_dist": 0.15
+    },
+    "SimCLR pretrained": {
+      "path": "C:\\Users\\admin\\Desktop\\diplomna\\simCLR\\oop\\resnet32\\models\\seed_123\\best_simclr_model_lr_0.005_epochs_400.pth",
+      "num_samples": 2500,
+      "compactness_mean": 0.571784,
+      "center_separation_mean": 0.586557,
+      "center_separation_min": 0.251214,
+      "separation_compactness_ratio": 1.025837,
+      "per_class_compactness": {
+        "airplane": 0.644221,
+        "automobile": 0.503005,
+        "bird": 0.638119,
+        "cat": 0.578867,
+        "deer": 0.57475,
+        "dog": 0.578092,
+        "frog": 0.519602,
+        "horse": 0.577126,
+        "ship": 0.606352,
+        "truck": 0.497704
+      },
+      "silhouette_score": 0.074618,
+      "nearest_center_pair": {
+        "left_class": "cat",
+        "right_class": "dog",
+        "distance": 0.251214
+      },
+      "pca_variance_sum": 0.2733441889286041,
+      "tsne_perplexity": 30.0,
+      "umap_neighbors": 20.0,
+      "umap_min_dist": 0.15
+    }
+  },
+  "downstream_comparisons": {
+    "sampled_per_class": 120,
+    "methods": [
+      "UMAP"
+    ],
+    "groups": {
+      "training_type": {
+        "Frozen / pretrained\nlow aug, 10000 labels": {
+          "record_key": "classifier_frozen_low_10000",
+          "mode": "frozen",
+          "aug_level": "low",
+          "dataset_size": 10000,
+          "test_accuracy": 76.87,
+          "encoder_source": "C:\\Users\\admin\\Desktop\\diplomna\\simCLR\\oop\\resnet32\\models\\seed_123\\best_simclr_model_lr_0.005_epochs_400.pth",
+          "num_samples": 1200,
+          "compactness_mean": 0.56765,
+          "center_separation_mean": 0.595004,
+          "center_separation_min": 0.267047,
+          "separation_compactness_ratio": 1.048189,
+          "per_class_compactness": {
+            "airplane": 0.64343,
+            "automobile": 0.497742,
+            "bird": 0.627694,
+            "cat": 0.569105,
+            "deer": 0.573494,
+            "dog": 0.576442,
+            "frog": 0.515838,
+            "horse": 0.574695,
+            "ship": 0.602266,
+            "truck": 0.495788
+          },
+          "silhouette_score": 0.077068,
+          "nearest_center_pair": {
+            "left_class": "cat",
+            "right_class": "dog",
+            "distance": 0.267047
+          },
+          "umap_neighbors": 20.0,
+          "umap_min_dist": 0.15
+        },
+        "Warm-started\nlow aug, 10000 labels": {
+          "record_key": "classifier_encoder_finetune_frozen_cls_low_10000",
+          "mode": "encoder_finetune_frozen_cls",
+          "aug_level": "low",
+          "dataset_size": 10000,
+          "test_accuracy": 82.17,
+          "encoder_source": "C:\\Users\\admin\\Desktop\\diplomna\\simCLR\\oop\\resnet32\\models\\seed_123\\classifier_encoder_finetune_frozen_cls_low_10000.pth",
+          "num_samples": 1200,
+          "compactness_mean": 0.508674,
+          "center_separation_mean": 0.663633,
+          "center_separation_min": 0.305852,
+          "separation_compactness_ratio": 1.304632,
+          "per_class_compactness": {
+            "airplane": 0.55196,
+            "automobile": 0.448382,
+            "bird": 0.556343,
+            "cat": 0.521811,
+            "deer": 0.518542,
+            "dog": 0.518266,
+            "frog": 0.477158,
+            "horse": 0.52728,
+            "ship": 0.52534,
+            "truck": 0.441658
+          },
+          "silhouette_score": 0.135342,
+          "nearest_center_pair": {
+            "left_class": "cat",
+            "right_class": "dog",
+            "distance": 0.305852
+          },
+          "umap_neighbors": 20.0,
+          "umap_min_dist": 0.15
+        },
+        "Initialization baseline\nlow aug, 10000 labels": {
+          "record_key": "classifier_finetune_low_10000",
+          "mode": "finetune",
+          "aug_level": "low",
+          "dataset_size": 10000,
+          "test_accuracy": 48.2,
+          "encoder_source": "C:\\Users\\admin\\Desktop\\diplomna\\simCLR\\oop\\resnet32\\models\\seed_123\\classifier_finetune_low_10000.pth",
+          "num_samples": 1200,
+          "compactness_mean": 0.421433,
+          "center_separation_mean": 0.536968,
+          "center_separation_min": 0.167421,
+          "separation_compactness_ratio": 1.27415,
+          "per_class_compactness": {
+            "airplane": 0.447963,
+            "automobile": 0.315584,
+            "bird": 0.462976,
+            "cat": 0.461356,
+            "deer": 0.504482,
+            "dog": 0.407434,
+            "frog": 0.425242,
+            "horse": 0.443426,
+            "ship": 0.385478,
+            "truck": 0.360385
+          },
+          "silhouette_score": -0.038873,
+          "nearest_center_pair": {
+            "left_class": "automobile",
+            "right_class": "truck",
+            "distance": 0.167421
+          },
+          "umap_neighbors": 20.0,
+          "umap_min_dist": 0.15
+        }
+      },
+      "augmentation": {
+        "Low augmentation": {
+          "record_key": "classifier_encoder_finetune_frozen_cls_low_10000",
+          "mode": "encoder_finetune_frozen_cls",
+          "aug_level": "low",
+          "dataset_size": 10000,
+          "test_accuracy": 82.17,
+          "encoder_source": "C:\\Users\\admin\\Desktop\\diplomna\\simCLR\\oop\\resnet32\\models\\seed_123\\classifier_encoder_finetune_frozen_cls_low_10000.pth",
+          "num_samples": 1200,
+          "compactness_mean": 0.508674,
+          "center_separation_mean": 0.663633,
+          "center_separation_min": 0.305852,
+          "separation_compactness_ratio": 1.304632,
+          "per_class_compactness": {
+            "airplane": 0.55196,
+            "automobile": 0.448382,
+            "bird": 0.556343,
+            "cat": 0.521811,
+            "deer": 0.518542,
+            "dog": 0.518266,
+            "frog": 0.477158,
+            "horse": 0.52728,
+            "ship": 0.52534,
+            "truck": 0.441658
+          },
+          "silhouette_score": 0.135342,
+          "nearest_center_pair": {
+            "left_class": "cat",
+            "right_class": "dog",
+            "distance": 0.305852
+          },
+          "umap_neighbors": 20.0,
+          "umap_min_dist": 0.15
+        },
+        "Medium augmentation": {
+          "record_key": "classifier_encoder_finetune_frozen_cls_medium_10000",
+          "mode": "encoder_finetune_frozen_cls",
+          "aug_level": "medium",
+          "dataset_size": 10000,
+          "test_accuracy": 82.68,
+          "encoder_source": "C:\\Users\\admin\\Desktop\\diplomna\\simCLR\\oop\\resnet32\\models\\seed_123\\classifier_encoder_finetune_frozen_cls_medium_10000.pth",
+          "num_samples": 1200,
+          "compactness_mean": 0.51835,
+          "center_separation_mean": 0.649498,
+          "center_separation_min": 0.286784,
+          "separation_compactness_ratio": 1.253012,
+          "per_class_compactness": {
+            "airplane": 0.569412,
+            "automobile": 0.453937,
+            "bird": 0.573406,
+            "cat": 0.533608,
+            "deer": 0.527561,
+            "dog": 0.530835,
+            "frog": 0.486878,
+            "horse": 0.531552,
+            "ship": 0.539587,
+            "truck": 0.43672
+          },
+          "silhouette_score": 0.120087,
+          "nearest_center_pair": {
+            "left_class": "cat",
+            "right_class": "dog",
+            "distance": 0.286784
+          },
+          "umap_neighbors": 20.0,
+          "umap_min_dist": 0.15
+        },
+        "High augmentation": {
+          "record_key": "classifier_encoder_finetune_frozen_cls_high_10000",
+          "mode": "encoder_finetune_frozen_cls",
+          "aug_level": "high",
+          "dataset_size": 10000,
+          "test_accuracy": 82.1,
+          "encoder_source": "C:\\Users\\admin\\Desktop\\diplomna\\simCLR\\oop\\resnet32\\models\\seed_123\\classifier_encoder_finetune_frozen_cls_high_10000.pth",
+          "num_samples": 1200,
+          "compactness_mean": 0.535452,
+          "center_separation_mean": 0.629232,
+          "center_separation_min": 0.286135,
+          "separation_compactness_ratio": 1.175143,
+          "per_class_compactness": {
+            "airplane": 0.592065,
+            "automobile": 0.466367,
+            "bird": 0.592505,
+            "cat": 0.541988,
+            "deer": 0.540673,
+            "dog": 0.551492,
+            "frog": 0.489711,
+            "horse": 0.548845,
+            "ship": 0.559987,
+            "truck": 0.470883
+          },
+          "silhouette_score": 0.105147,
+          "nearest_center_pair": {
+            "left_class": "cat",
+            "right_class": "dog",
+            "distance": 0.286135
+          },
+          "umap_neighbors": 20.0,
+          "umap_min_dist": 0.15
+        }
+      },
+      "label_budget": {
+        "500 labels": {
+          "record_key": "classifier_encoder_finetune_frozen_cls_low_500",
+          "mode": "encoder_finetune_frozen_cls",
+          "aug_level": "low",
+          "dataset_size": 500,
+          "test_accuracy": 67.34,
+          "encoder_source": "C:\\Users\\admin\\Desktop\\diplomna\\simCLR\\oop\\resnet32\\models\\seed_123\\classifier_encoder_finetune_frozen_cls_low_500.pth",
+          "num_samples": 1200,
+          "compactness_mean": 0.566797,
+          "center_separation_mean": 0.602999,
+          "center_separation_min": 0.267108,
+          "separation_compactness_ratio": 1.063871,
+          "per_class_compactness": {
+            "airplane": 0.640507,
+            "automobile": 0.489191,
+            "bird": 0.63091,
+            "cat": 0.572072,
+            "deer": 0.579526,
+            "dog": 0.575634,
+            "frog": 0.522271,
+            "horse": 0.57578,
+            "ship": 0.593522,
+            "truck": 0.488559
+          },
+          "silhouette_score": 0.081305,
+          "nearest_center_pair": {
+            "left_class": "cat",
+            "right_class": "dog",
+            "distance": 0.267108
+          },
+          "umap_neighbors": 20.0,
+          "umap_min_dist": 0.15
+        },
+        "1000 labels": {
+          "record_key": "classifier_encoder_finetune_frozen_cls_low_1000",
+          "mode": "encoder_finetune_frozen_cls",
+          "aug_level": "low",
+          "dataset_size": 1000,
+          "test_accuracy": 72.32,
+          "encoder_source": "C:\\Users\\admin\\Desktop\\diplomna\\simCLR\\oop\\resnet32\\models\\seed_123\\classifier_encoder_finetune_frozen_cls_low_1000.pth",
+          "num_samples": 1200,
+          "compactness_mean": 0.565178,
+          "center_separation_mean": 0.610855,
+          "center_separation_min": 0.265137,
+          "separation_compactness_ratio": 1.08082,
+          "per_class_compactness": {
+            "airplane": 0.636997,
+            "automobile": 0.477522,
+            "bird": 0.634274,
+            "cat": 0.574011,
+            "deer": 0.585054,
+            "dog": 0.572447,
+            "frog": 0.530607,
+            "horse": 0.574489,
+            "ship": 0.584814,
+            "truck": 0.481564
+          },
+          "silhouette_score": 0.085535,
+          "nearest_center_pair": {
+            "left_class": "cat",
+            "right_class": "dog",
+            "distance": 0.265137
+          },
+          "umap_neighbors": 20.0,
+          "umap_min_dist": 0.15
+        },
+        "5000 labels": {
+          "record_key": "classifier_encoder_finetune_frozen_cls_low_5000",
+          "mode": "encoder_finetune_frozen_cls",
+          "aug_level": "low",
+          "dataset_size": 5000,
+          "test_accuracy": 80.24,
+          "encoder_source": "C:\\Users\\admin\\Desktop\\diplomna\\simCLR\\oop\\resnet32\\models\\seed_123\\classifier_encoder_finetune_frozen_cls_low_5000.pth",
+          "num_samples": 1200,
+          "compactness_mean": 0.518466,
+          "center_separation_mean": 0.661253,
+          "center_separation_min": 0.278532,
+          "separation_compactness_ratio": 1.275403,
+          "per_class_compactness": {
+            "airplane": 0.565304,
+            "automobile": 0.45716,
+            "bird": 0.571876,
+            "cat": 0.536939,
+            "deer": 0.517973,
+            "dog": 0.531647,
+            "frog": 0.500972,
+            "horse": 0.526177,
+            "ship": 0.537944,
+            "truck": 0.438672
+          },
+          "silhouette_score": 0.122709,
+          "nearest_center_pair": {
+            "left_class": "cat",
+            "right_class": "dog",
+            "distance": 0.278532
+          },
+          "umap_neighbors": 20.0,
+          "umap_min_dist": 0.15
+        },
+        "10000 labels": {
+          "record_key": "classifier_encoder_finetune_frozen_cls_low_10000",
+          "mode": "encoder_finetune_frozen_cls",
+          "aug_level": "low",
+          "dataset_size": 10000,
+          "test_accuracy": 82.17,
+          "encoder_source": "C:\\Users\\admin\\Desktop\\diplomna\\simCLR\\oop\\resnet32\\models\\seed_123\\classifier_encoder_finetune_frozen_cls_low_10000.pth",
+          "num_samples": 1200,
+          "compactness_mean": 0.508674,
+          "center_separation_mean": 0.663633,
+          "center_separation_min": 0.305852,
+          "separation_compactness_ratio": 1.304632,
+          "per_class_compactness": {
+            "airplane": 0.55196,
+            "automobile": 0.448382,
+            "bird": 0.556343,
+            "cat": 0.521811,
+            "deer": 0.518542,
+            "dog": 0.518266,
+            "frog": 0.477158,
+            "horse": 0.52728,
+            "ship": 0.52534,
+            "truck": 0.441658
+          },
+          "silhouette_score": 0.135342,
+          "nearest_center_pair": {
+            "left_class": "cat",
+            "right_class": "dog",
+            "distance": 0.305852
+          },
+          "umap_neighbors": 20.0,
+          "umap_min_dist": 0.15
+        }
+      }
+    }
+  }
+}

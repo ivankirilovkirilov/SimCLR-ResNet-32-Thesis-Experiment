@@ -1,0 +1,6 @@
+{
+  "encoder_checkpoint": "C:\\Users\\admin\\Desktop\\diplomna\\simCLR\\oop\\resnet32\\models\\seed_123\\best_simclr_model_lr_0.005_epochs_400.pth",
+  "feature_bank_size": 50000,
+  "top1_accuracy": 74.12,
+  "top5_accuracy": 76.99
+}

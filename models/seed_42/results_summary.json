@@ -1,0 +1,362 @@
+{
+  "classifier_frozen_low_500": {
+    "mode": "frozen",
+    "aug_level": "low",
+    "dataset_size": 500,
+    "test_accuracy": 50.57,
+    "best_val_acc": 60.0,
+    "epochs_trained": 28,
+    "duration_seconds": 52.097,
+    "mean_epoch_seconds": 1.861
+  },
+  "classifier_frozen_low_1000": {
+    "mode": "frozen",
+    "aug_level": "low",
+    "dataset_size": 1000,
+    "test_accuracy": 65.78,
+    "best_val_acc": 72.0,
+    "epochs_trained": 28,
+    "duration_seconds": 52.933,
+    "mean_epoch_seconds": 1.89
+  },
+  "classifier_frozen_low_5000": {
+    "mode": "frozen",
+    "aug_level": "low",
+    "dataset_size": 5000,
+    "test_accuracy": 76.86,
+    "best_val_acc": 76.0,
+    "epochs_trained": 51,
+    "duration_seconds": 68.42,
+    "mean_epoch_seconds": 1.342
+  },
+  "classifier_frozen_low_10000": {
+    "mode": "frozen",
+    "aug_level": "low",
+    "dataset_size": 10000,
+    "test_accuracy": 77.7,
+    "best_val_acc": 79.0,
+    "epochs_trained": 51,
+    "duration_seconds": 82.043,
+    "mean_epoch_seconds": 1.609
+  },
+  "classifier_frozen_medium_500": {
+    "mode": "frozen",
+    "aug_level": "medium",
+    "dataset_size": 500,
+    "test_accuracy": 55.65,
+    "best_val_acc": 62.0,
+    "epochs_trained": 33,
+    "duration_seconds": 53.474,
+    "mean_epoch_seconds": 1.62
+  },
+  "classifier_frozen_medium_1000": {
+    "mode": "frozen",
+    "aug_level": "medium",
+    "dataset_size": 1000,
+    "test_accuracy": 68.58,
+    "best_val_acc": 74.0,
+    "epochs_trained": 35,
+    "duration_seconds": 55.488,
+    "mean_epoch_seconds": 1.585
+  },
+  "classifier_frozen_medium_5000": {
+    "mode": "frozen",
+    "aug_level": "medium",
+    "dataset_size": 5000,
+    "test_accuracy": 75.83,
+    "best_val_acc": 74.6,
+    "epochs_trained": 41,
+    "duration_seconds": 68.344,
+    "mean_epoch_seconds": 1.667
+  },
+  "classifier_frozen_medium_10000": {
+    "mode": "frozen",
+    "aug_level": "medium",
+    "dataset_size": 10000,
+    "test_accuracy": 76.98,
+    "best_val_acc": 77.7,
+    "epochs_trained": 39,
+    "duration_seconds": 82.541,
+    "mean_epoch_seconds": 2.116
+  },
+  "classifier_frozen_high_500": {
+    "mode": "frozen",
+    "aug_level": "high",
+    "dataset_size": 500,
+    "test_accuracy": 58.0,
+    "best_val_acc": 62.0,
+    "epochs_trained": 35,
+    "duration_seconds": 59.892,
+    "mean_epoch_seconds": 1.711
+  },
+  "classifier_frozen_high_1000": {
+    "mode": "frozen",
+    "aug_level": "high",
+    "dataset_size": 1000,
+    "test_accuracy": 67.19,
+    "best_val_acc": 73.0,
+    "epochs_trained": 31,
+    "duration_seconds": 60.569,
+    "mean_epoch_seconds": 1.954
+  },
+  "classifier_frozen_high_5000": {
+    "mode": "frozen",
+    "aug_level": "high",
+    "dataset_size": 5000,
+    "test_accuracy": 75.77,
+    "best_val_acc": 75.0,
+    "epochs_trained": 44,
+    "duration_seconds": 92.983,
+    "mean_epoch_seconds": 2.113
+  },
+  "classifier_frozen_high_10000": {
+    "mode": "frozen",
+    "aug_level": "high",
+    "dataset_size": 10000,
+    "test_accuracy": 76.71,
+    "best_val_acc": 76.7,
+    "epochs_trained": 41,
+    "duration_seconds": 125.228,
+    "mean_epoch_seconds": 3.054
+  },
+  "classifier_encoder_finetune_frozen_cls_low_500": {
+    "mode": "encoder_finetune_frozen_cls",
+    "aug_level": "low",
+    "dataset_size": 500,
+    "test_accuracy": 68.52,
+    "best_val_acc": 72.0,
+    "epochs_trained": 31,
+    "duration_seconds": 53.662,
+    "mean_epoch_seconds": 1.731
+  },
+  "classifier_encoder_finetune_frozen_cls_low_1000": {
+    "mode": "encoder_finetune_frozen_cls",
+    "aug_level": "low",
+    "dataset_size": 1000,
+    "test_accuracy": 72.3,
+    "best_val_acc": 76.0,
+    "epochs_trained": 22,
+    "duration_seconds": 54.477,
+    "mean_epoch_seconds": 2.476
+  },
+  "classifier_encoder_finetune_frozen_cls_low_5000": {
+    "mode": "encoder_finetune_frozen_cls",
+    "aug_level": "low",
+    "dataset_size": 5000,
+    "test_accuracy": 79.98,
+    "best_val_acc": 79.6,
+    "epochs_trained": 29,
+    "duration_seconds": 74.61,
+    "mean_epoch_seconds": 2.573
+  },
+  "classifier_encoder_finetune_frozen_cls_low_10000": {
+    "mode": "encoder_finetune_frozen_cls",
+    "aug_level": "low",
+    "dataset_size": 10000,
+    "test_accuracy": 81.82,
+    "best_val_acc": 85.3,
+    "epochs_trained": 54,
+    "duration_seconds": 135.758,
+    "mean_epoch_seconds": 2.514
+  },
+  "classifier_encoder_finetune_frozen_cls_medium_500": {
+    "mode": "encoder_finetune_frozen_cls",
+    "aug_level": "medium",
+    "dataset_size": 500,
+    "test_accuracy": 68.24,
+    "best_val_acc": 74.0,
+    "epochs_trained": 30,
+    "duration_seconds": 55.08,
+    "mean_epoch_seconds": 1.836
+  },
+  "classifier_encoder_finetune_frozen_cls_medium_1000": {
+    "mode": "encoder_finetune_frozen_cls",
+    "aug_level": "medium",
+    "dataset_size": 1000,
+    "test_accuracy": 72.3,
+    "best_val_acc": 77.0,
+    "epochs_trained": 24,
+    "duration_seconds": 55.612,
+    "mean_epoch_seconds": 2.317
+  },
+  "classifier_encoder_finetune_frozen_cls_medium_5000": {
+    "mode": "encoder_finetune_frozen_cls",
+    "aug_level": "medium",
+    "dataset_size": 5000,
+    "test_accuracy": 80.29,
+    "best_val_acc": 80.4,
+    "epochs_trained": 36,
+    "duration_seconds": 81.997,
+    "mean_epoch_seconds": 2.278
+  },
+  "classifier_encoder_finetune_frozen_cls_medium_10000": {
+    "mode": "encoder_finetune_frozen_cls",
+    "aug_level": "medium",
+    "dataset_size": 10000,
+    "test_accuracy": 82.54,
+    "best_val_acc": 83.9,
+    "epochs_trained": 42,
+    "duration_seconds": 120.128,
+    "mean_epoch_seconds": 2.86
+  },
+  "classifier_encoder_finetune_frozen_cls_high_500": {
+    "mode": "encoder_finetune_frozen_cls",
+    "aug_level": "high",
+    "dataset_size": 500,
+    "test_accuracy": 61.8,
+    "best_val_acc": 64.0,
+    "epochs_trained": 14,
+    "duration_seconds": 54.016,
+    "mean_epoch_seconds": 3.858
+  },
+  "classifier_encoder_finetune_frozen_cls_high_1000": {
+    "mode": "encoder_finetune_frozen_cls",
+    "aug_level": "high",
+    "dataset_size": 1000,
+    "test_accuracy": 70.4,
+    "best_val_acc": 74.0,
+    "epochs_trained": 17,
+    "duration_seconds": 56.955,
+    "mean_epoch_seconds": 3.35
+  },
+  "classifier_encoder_finetune_frozen_cls_high_5000": {
+    "mode": "encoder_finetune_frozen_cls",
+    "aug_level": "high",
+    "dataset_size": 5000,
+    "test_accuracy": 77.99,
+    "best_val_acc": 76.0,
+    "epochs_trained": 20,
+    "duration_seconds": 74.18,
+    "mean_epoch_seconds": 3.709
+  },
+  "classifier_encoder_finetune_frozen_cls_high_10000": {
+    "mode": "encoder_finetune_frozen_cls",
+    "aug_level": "high",
+    "dataset_size": 10000,
+    "test_accuracy": 78.66,
+    "best_val_acc": 78.7,
+    "epochs_trained": 19,
+    "duration_seconds": 90.842,
+    "mean_epoch_seconds": 4.781
+  },
+  "classifier_finetune_low_500": {
+    "mode": "finetune",
+    "aug_level": "low",
+    "dataset_size": 500,
+    "test_accuracy": 24.67,
+    "best_val_acc": 34.0,
+    "epochs_trained": 42,
+    "duration_seconds": 55.698,
+    "mean_epoch_seconds": 1.326
+  },
+  "classifier_finetune_low_1000": {
+    "mode": "finetune",
+    "aug_level": "low",
+    "dataset_size": 1000,
+    "test_accuracy": 28.68,
+    "best_val_acc": 29.0,
+    "epochs_trained": 25,
+    "duration_seconds": 55.468,
+    "mean_epoch_seconds": 2.219
+  },
+  "classifier_finetune_low_5000": {
+    "mode": "finetune",
+    "aug_level": "low",
+    "dataset_size": 5000,
+    "test_accuracy": 41.05,
+    "best_val_acc": 41.4,
+    "epochs_trained": 15,
+    "duration_seconds": 62.282,
+    "mean_epoch_seconds": 4.152
+  },
+  "classifier_finetune_low_10000": {
+    "mode": "finetune",
+    "aug_level": "low",
+    "dataset_size": 10000,
+    "test_accuracy": 47.67,
+    "best_val_acc": 48.2,
+    "epochs_trained": 17,
+    "duration_seconds": 76.469,
+    "mean_epoch_seconds": 4.498
+  },
+  "classifier_finetune_medium_500": {
+    "mode": "finetune",
+    "aug_level": "medium",
+    "dataset_size": 500,
+    "test_accuracy": 33.69,
+    "best_val_acc": 36.0,
+    "epochs_trained": 43,
+    "duration_seconds": 57.78,
+    "mean_epoch_seconds": 1.344
+  },
+  "classifier_finetune_medium_1000": {
+    "mode": "finetune",
+    "aug_level": "medium",
+    "dataset_size": 1000,
+    "test_accuracy": 37.38,
+    "best_val_acc": 45.0,
+    "epochs_trained": 25,
+    "duration_seconds": 56.472,
+    "mean_epoch_seconds": 2.259
+  },
+  "classifier_finetune_medium_5000": {
+    "mode": "finetune",
+    "aug_level": "medium",
+    "dataset_size": 5000,
+    "test_accuracy": 53.98,
+    "best_val_acc": 54.6,
+    "epochs_trained": 27,
+    "duration_seconds": 74.8,
+    "mean_epoch_seconds": 2.77
+  },
+  "classifier_finetune_medium_10000": {
+    "mode": "finetune",
+    "aug_level": "medium",
+    "dataset_size": 10000,
+    "test_accuracy": 67.21,
+    "best_val_acc": 70.5,
+    "epochs_trained": 42,
+    "duration_seconds": 119.898,
+    "mean_epoch_seconds": 2.855
+  },
+  "classifier_finetune_high_500": {
+    "mode": "finetune",
+    "aug_level": "high",
+    "dataset_size": 500,
+    "test_accuracy": 20.2,
+    "best_val_acc": 20.0,
+    "epochs_trained": 18,
+    "duration_seconds": 55.161,
+    "mean_epoch_seconds": 3.064
+  },
+  "classifier_finetune_high_1000": {
+    "mode": "finetune",
+    "aug_level": "high",
+    "dataset_size": 1000,
+    "test_accuracy": 39.76,
+    "best_val_acc": 41.0,
+    "epochs_trained": 48,
+    "duration_seconds": 70.501,
+    "mean_epoch_seconds": 1.469
+  },
+  "classifier_finetune_high_5000": {
+    "mode": "finetune",
+    "aug_level": "high",
+    "dataset_size": 5000,
+    "test_accuracy": 51.38,
+    "best_val_acc": 48.8,
+    "epochs_trained": 38,
+    "duration_seconds": 103.452,
+    "mean_epoch_seconds": 2.722
+  },
+  "classifier_finetune_high_10000": {
+    "mode": "finetune",
+    "aug_level": "high",
+    "dataset_size": 10000,
+    "test_accuracy": 73.31,
+    "best_val_acc": 69.1,
+    "epochs_trained": 78,
+    "duration_seconds": 236.484,
+    "mean_epoch_seconds": 3.032
+  }
+}

@@ -1,0 +1,320 @@
+{
+  "frozen": {
+    "selected_key": "classifier_frozen_low_10000",
+    "model_path": "C:\\Users\\admin\\Desktop\\diplomna\\simCLR\\oop\\resnet32\\models\\seed_123\\classifier_frozen_low_10000.pth",
+    "stored_test_accuracy": 76.87,
+    "recomputed_test_accuracy": 76.87,
+    "aug_level": "low",
+    "dataset_size": 10000,
+    "ece": 0.01703,
+    "ece_percent": 1.703,
+    "brier": 0.313183,
+    "bin_edges": [
+      0.0,
+      0.1,
+      0.2,
+      0.30000000000000004,
+      0.4,
+      0.5,
+      0.6000000000000001,
+      0.7000000000000001,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "bins": [
+      {
+        "left": 0.0,
+        "right": 0.1,
+        "count": 0,
+        "avg_confidence": 0.0,
+        "accuracy": 0.0,
+        "gap": 0.0
+      },
+      {
+        "left": 0.1,
+        "right": 0.2,
+        "count": 6,
+        "avg_confidence": 0.180442,
+        "accuracy": 0.166667,
+        "gap": 0.013776
+      },
+      {
+        "left": 0.2,
+        "right": 0.3,
+        "count": 293,
+        "avg_confidence": 0.265794,
+        "accuracy": 0.290102,
+        "gap": 0.024308
+      },
+      {
+        "left": 0.3,
+        "right": 0.4,
+        "count": 765,
+        "avg_confidence": 0.353434,
+        "accuracy": 0.375163,
+        "gap": 0.021729
+      },
+      {
+        "left": 0.4,
+        "right": 0.5,
+        "count": 950,
+        "avg_confidence": 0.453101,
+        "accuracy": 0.466316,
+        "gap": 0.013214
+      },
+      {
+        "left": 0.5,
+        "right": 0.6,
+        "count": 1005,
+        "avg_confidence": 0.547709,
+        "accuracy": 0.58806,
+        "gap": 0.04035
+      },
+      {
+        "left": 0.6,
+        "right": 0.7,
+        "count": 910,
+        "avg_confidence": 0.650523,
+        "accuracy": 0.658242,
+        "gap": 0.007719
+      },
+      {
+        "left": 0.7,
+        "right": 0.8,
+        "count": 884,
+        "avg_confidence": 0.750955,
+        "accuracy": 0.794118,
+        "gap": 0.043162
+      },
+      {
+        "left": 0.8,
+        "right": 0.9,
+        "count": 1084,
+        "avg_confidence": 0.852865,
+        "accuracy": 0.877306,
+        "gap": 0.024441
+      },
+      {
+        "left": 0.9,
+        "right": 1.0,
+        "count": 4103,
+        "avg_confidence": 0.976433,
+        "accuracy": 0.981721,
+        "gap": 0.005288
+      }
+    ]
+  },
+  "finetune": {
+    "selected_key": "classifier_finetune_high_10000",
+    "model_path": "C:\\Users\\admin\\Desktop\\diplomna\\simCLR\\oop\\resnet32\\models\\seed_123\\classifier_finetune_high_10000.pth",
+    "stored_test_accuracy": 74.83,
+    "recomputed_test_accuracy": 74.83,
+    "aug_level": "high",
+    "dataset_size": 10000,
+    "ece": 0.055773,
+    "ece_percent": 5.577,
+    "brier": 0.356406,
+    "bin_edges": [
+      0.0,
+      0.1,
+      0.2,
+      0.30000000000000004,
+      0.4,
+      0.5,
+      0.6000000000000001,
+      0.7000000000000001,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "bins": [
+      {
+        "left": 0.0,
+        "right": 0.1,
+        "count": 0,
+        "avg_confidence": 0.0,
+        "accuracy": 0.0,
+        "gap": 0.0
+      },
+      {
+        "left": 0.1,
+        "right": 0.2,
+        "count": 1,
+        "avg_confidence": 0.189455,
+        "accuracy": 0.0,
+        "gap": 0.189455
+      },
+      {
+        "left": 0.2,
+        "right": 0.3,
+        "count": 126,
+        "avg_confidence": 0.26764,
+        "accuracy": 0.246032,
+        "gap": 0.021608
+      },
+      {
+        "left": 0.3,
+        "right": 0.4,
+        "count": 433,
+        "avg_confidence": 0.357209,
+        "accuracy": 0.309469,
+        "gap": 0.047741
+      },
+      {
+        "left": 0.4,
+        "right": 0.5,
+        "count": 726,
+        "avg_confidence": 0.453368,
+        "accuracy": 0.431129,
+        "gap": 0.022238
+      },
+      {
+        "left": 0.5,
+        "right": 0.6,
+        "count": 875,
+        "avg_confidence": 0.551045,
+        "accuracy": 0.522286,
+        "gap": 0.028759
+      },
+      {
+        "left": 0.6,
+        "right": 0.7,
+        "count": 864,
+        "avg_confidence": 0.650879,
+        "accuracy": 0.550926,
+        "gap": 0.099953
+      },
+      {
+        "left": 0.7,
+        "right": 0.8,
+        "count": 853,
+        "avg_confidence": 0.749718,
+        "accuracy": 0.637749,
+        "gap": 0.111969
+      },
+      {
+        "left": 0.8,
+        "right": 0.9,
+        "count": 1151,
+        "avg_confidence": 0.854161,
+        "accuracy": 0.734144,
+        "gap": 0.120017
+      },
+      {
+        "left": 0.9,
+        "right": 1.0,
+        "count": 4971,
+        "avg_confidence": 0.976832,
+        "accuracy": 0.942064,
+        "gap": 0.034768
+      }
+    ]
+  },
+  "encoder_finetune_frozen_cls": {
+    "selected_key": "classifier_encoder_finetune_frozen_cls_medium_10000",
+    "model_path": "C:\\Users\\admin\\Desktop\\diplomna\\simCLR\\oop\\resnet32\\models\\seed_123\\classifier_encoder_finetune_frozen_cls_medium_10000.pth",
+    "stored_test_accuracy": 82.68,
+    "recomputed_test_accuracy": 82.68,
+    "aug_level": "medium",
+    "dataset_size": 10000,
+    "ece": 0.027161,
+    "ece_percent": 2.716,
+    "brier": 0.2426,
+    "bin_edges": [
+      0.0,
+      0.1,
+      0.2,
+      0.30000000000000004,
+      0.4,
+      0.5,
+      0.6000000000000001,
+      0.7000000000000001,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "bins": [
+      {
+        "left": 0.0,
+        "right": 0.1,
+        "count": 0,
+        "avg_confidence": 0.0,
+        "accuracy": 0.0,
+        "gap": 0.0
+      },
+      {
+        "left": 0.1,
+        "right": 0.2,
+        "count": 1,
+        "avg_confidence": 0.188272,
+        "accuracy": 0.0,
+        "gap": 0.188272
+      },
+      {
+        "left": 0.2,
+        "right": 0.3,
+        "count": 57,
+        "avg_confidence": 0.267803,
+        "accuracy": 0.210526,
+        "gap": 0.057277
+      },
+      {
+        "left": 0.3,
+        "right": 0.4,
+        "count": 266,
+        "avg_confidence": 0.356392,
+        "accuracy": 0.293233,
+        "gap": 0.063159
+      },
+      {
+        "left": 0.4,
+        "right": 0.5,
+        "count": 517,
+        "avg_confidence": 0.455146,
+        "accuracy": 0.400387,
+        "gap": 0.054759
+      },
+      {
+        "left": 0.5,
+        "right": 0.6,
+        "count": 645,
+        "avg_confidence": 0.550827,
+        "accuracy": 0.536434,
+        "gap": 0.014393
+      },
+      {
+        "left": 0.6,
+        "right": 0.7,
+        "count": 722,
+        "avg_confidence": 0.651543,
+        "accuracy": 0.584488,
+        "gap": 0.067056
+      },
+      {
+        "left": 0.7,
+        "right": 0.8,
+        "count": 734,
+        "avg_confidence": 0.751214,
+        "accuracy": 0.712534,
+        "gap": 0.03868
+      },
+      {
+        "left": 0.8,
+        "right": 0.9,
+        "count": 953,
+        "avg_confidence": 0.853726,
+        "accuracy": 0.806925,
+        "gap": 0.0468
+      },
+      {
+        "left": 0.9,
+        "right": 1.0,
+        "count": 6105,
+        "avg_confidence": 0.98335,
+        "accuracy": 0.968223,
+        "gap": 0.015127
+      }
+    ]
+  }
+}

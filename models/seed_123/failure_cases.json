@@ -1,0 +1,101 @@
+{
+  "frozen": {
+    "selected_key": "classifier_frozen_low_10000",
+    "mode": "frozen",
+    "dominant_confusion": {
+      "true_class": 5,
+      "pred_class": 3,
+      "true_class_name": "dog",
+      "pred_class_name": "cat",
+      "count": 191
+    },
+    "samples": [
+      {
+        "sample_index": 158,
+        "confidence": 0.778202,
+        "confidence_percent": 77.82
+      },
+      {
+        "sample_index": 6035,
+        "confidence": 0.769532,
+        "confidence_percent": 76.95
+      },
+      {
+        "sample_index": 8752,
+        "confidence": 0.756619,
+        "confidence_percent": 75.66
+      },
+      {
+        "sample_index": 1940,
+        "confidence": 0.748286,
+        "confidence_percent": 74.83
+      }
+    ]
+  },
+  "finetune": {
+    "selected_key": "classifier_finetune_high_10000",
+    "mode": "finetune",
+    "dominant_confusion": {
+      "true_class": 3,
+      "pred_class": 5,
+      "true_class_name": "cat",
+      "pred_class_name": "dog",
+      "count": 126
+    },
+    "samples": [
+      {
+        "sample_index": 7827,
+        "confidence": 0.990368,
+        "confidence_percent": 99.04
+      },
+      {
+        "sample_index": 8183,
+        "confidence": 0.987499,
+        "confidence_percent": 98.75
+      },
+      {
+        "sample_index": 7367,
+        "confidence": 0.952459,
+        "confidence_percent": 95.25
+      },
+      {
+        "sample_index": 4996,
+        "confidence": 0.948379,
+        "confidence_percent": 94.84
+      }
+    ]
+  },
+  "encoder_finetune_frozen_cls": {
+    "selected_key": "classifier_encoder_finetune_frozen_cls_medium_10000",
+    "mode": "encoder_finetune_frozen_cls",
+    "dominant_confusion": {
+      "true_class": 3,
+      "pred_class": 5,
+      "true_class_name": "cat",
+      "pred_class_name": "dog",
+      "count": 169
+    },
+    "samples": [
+      {
+        "sample_index": 5856,
+        "confidence": 0.992529,
+        "confidence_percent": 99.25
+      },
+      {
+        "sample_index": 4718,
+        "confidence": 0.987543,
+        "confidence_percent": 98.75
+      },
+      {
+        "sample_index": 7549,
+        "confidence": 0.985087,
+        "confidence_percent": 98.51
+      },
+      {
+        "sample_index": 7827,
+        "confidence": 0.978842,
+        "confidence_percent": 97.88
+      }
+    ]
+  }
+}
